@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="xain2.png">
+<SubTexture name="xain2 idle0003" x="4117" y="3153" width="445" height="783" frameX="-474" frameY="-554" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0004" x="3215" y="1614" width="449" height="805" frameX="-483" frameY="-536" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0005" x="3398" y="3302" width="423" height="790" frameX="-501" frameY="-561" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0006" x="1828" y="1684" width="435" height="811" frameX="-501" frameY="-556" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0007" x="1335" y="2497" width="447" height="802" frameX="-503" frameY="-551" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0008" x="3188" y="2497" width="438" height="800" frameX="-491" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0009" x="3215" y="0" width="451" height="807" frameX="-506" frameY="-551" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0010" x="2786" y="0" width="429" height="808" frameX="-496" frameY="-528" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0011" x="4117" y="1579" width="436" height="788" frameX="-490" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0012" x="439" y="861" width="462" height="821" frameX="-498" frameY="-546" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle0013" x="449" y="1684" width="444" height="812" frameX="-483" frameY="-530" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle loop0000" x="0" y="861" width="439" height="823" frameX="-488" frameY="-519" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle loop0001" x="2431" y="3302" width="441" height="791" frameX="-504" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 idle loop0002" x="1888" y="0" width="476" height="816" frameX="-478" frameY="-523" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0000" x="0" y="0" width="429" height="861" frameX="-510" frameY="-478" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0000" x="0" y="0" width="429" height="861" frameX="-510" frameY="-478" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0000" x="0" y="0" width="429" height="861" frameX="-510" frameY="-478" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0001" x="2364" y="0" width="422" height="814" frameX="-513" frameY="-525" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0002" x="2786" y="808" width="420" height="804" frameX="-517" frameY="-531" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0003" x="451" y="2497" width="431" height="804" frameX="-500" frameY="-537" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0004" x="429" y="0" width="444" height="837" frameX="-515" frameY="-538" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0005" x="882" y="2497" width="453" height="804" frameX="-495" frameY="-533" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0006" x="1984" y="3302" width="447" height="792" frameX="-493" frameY="-543" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0007" x="1782" y="2497" width="465" height="802" frameX="-485" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0008" x="3666" y="0" width="451" height="797" frameX="-483" frameY="-538" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 up0009" x="901" y="861" width="433" height="820" frameX="-494" frameY="-521" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0000" x="4644" y="1562" width="457" height="774" frameX="-469" frameY="-589" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0000" x="4644" y="1562" width="457" height="774" frameX="-469" frameY="-589" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0001" x="460" y="4099" width="471" height="776" frameX="-456" frameY="-577" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0002" x="1522" y="3302" width="462" height="795" frameX="-493" frameY="-565" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0003" x="3666" y="2388" width="437" height="793" frameX="-491" frameY="-545" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0004" x="873" y="0" width="468" height="826" frameX="-455" frameY="-516" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0005" x="4117" y="2367" width="444" height="786" frameX="-505" frameY="-551" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0006" x="0" y="2497" width="451" height="805" frameX="-485" frameY="-530" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0007" x="1334" y="861" width="443" height="820" frameX="-507" frameY="-549" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 down0008" x="2247" y="2497" width="438" height="802" frameX="-489" frameY="-535" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0000" x="4644" y="0" width="457" height="783" frameX="-441" frameY="-552" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0001" x="1888" y="816" width="442" height="815" frameX="-461" frameY="-563" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0002" x="3666" y="1593" width="435" height="795" frameX="-477" frameY="-552" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0003" x="2786" y="1612" width="418" height="799" frameX="-491" frameY="-553" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0004" x="514" y="3302" width="484" height="796" frameX="-464" frameY="-539" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0005" x="0" y="1684" width="449" height="813" frameX="-492" frameY="-545" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0006" x="4117" y="790" width="421" height="789" frameX="-505" frameY="-549" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0007" x="2263" y="1684" width="456" height="810" frameX="-495" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0008" x="3666" y="797" width="442" height="796" frameX="-492" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0009" x="3215" y="807" width="444" height="807" frameX="-483" frameY="-528" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 left0010" x="893" y="1684" width="453" height="812" frameX="-509" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0000" x="1346" y="1684" width="482" height="812" frameX="-587" frameY="-548" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0000" x="1346" y="1684" width="482" height="812" frameX="-587" frameY="-548" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0000" x="1346" y="1684" width="482" height="812" frameX="-587" frameY="-548" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0000" x="1346" y="1684" width="482" height="812" frameX="-587" frameY="-548" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0001" x="2685" y="2497" width="503" height="801" frameX="-563" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0002" x="0" y="3302" width="514" height="797" frameX="-523" frameY="-544" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0003" x="998" y="3302" width="524" height="796" frameX="-526" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0004" x="1341" y="0" width="547" height="824" frameX="-516" frameY="-547" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0005" x="2872" y="3302" width="526" height="791" frameX="-517" frameY="-544" frameWidth="1440" frameHeight="1440" />
+<SubTexture name="xain2 right0006" x="4117" y="0" width="527" height="790" frameX="-499" frameY="-545" frameWidth="1440" frameHeight="1440" />
+</TextureAtlas>

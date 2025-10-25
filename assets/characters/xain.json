@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-250,
+				300
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "xain idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-256,
+				301
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "xain up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-233,
+				294
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "xain left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-272,
+				292
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "xain right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-246,
+				297
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "xain down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/xain",
+	"position": [
+		200,
+		900
+	],
+	"healthicon": "xain",
+	"flip_x": false,
+	"healthbar_colors": [
+		53,
+		24,
+		116
+	],
+	"camera_position": [
+		-175,
+		-650
+	],
+	"sing_duration": 4,
+	"scale": 1.8
+}

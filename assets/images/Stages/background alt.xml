@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="background alt.png">
+<SubTexture name="background alt loop0000" x="0" y="0" width="2560" height="1440" frameX="0" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="background alt loop0001" x="2560" y="0" width="2560" height="1440" frameX="0" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="background alt loop0002" x="2560" y="0" width="2560" height="1440" frameX="0" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="background alt loop0003" x="0" y="1440" width="2560" height="1440" frameX="0" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="background alt loop0004" x="2560" y="1440" width="2560" height="1440" frameX="0" frameY="0" frameWidth="2560" frameHeight="1440" />
+</TextureAtlas>

@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-236,
+				299
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "sonic-tired idle"
+		},
+		{
+			"offsets": [
+				-256,
+				301
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "sonic-tired up"
+		},
+		{
+			"offsets": [
+				-246,
+				297
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "sonic-tired down"
+		},
+		{
+			"offsets": [
+				-253,
+				294
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "sonic-tired left"
+		},
+		{
+			"offsets": [
+				-252,
+				292
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "sonic-tired right"
+		},
+		{
+			"offsets": [
+				-260,
+				300
+			],
+			"loop": false,
+			"fps": 19,
+			"anim": "GTFO",
+			"indices": [],
+			"name": "sonic-tired line"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sonic-tired",
+	"position": [
+		-570,
+		800
+	],
+	"healthicon": "sonictired",
+	"flip_x": true,
+	"healthbar_colors": [
+		44,
+		111,
+		197
+	],
+	"camera_position": [
+		0,
+		-800
+	],
+	"sing_duration": 4,
+	"scale": 1.8
+}

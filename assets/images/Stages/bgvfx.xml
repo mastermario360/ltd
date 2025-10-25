@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bgvfx.png">
+<SubTexture name="bgvfx loop0000" x="0" y="0" width="2508" height="1440" frameX="-52" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="bgvfx loop0001" x="2508" y="0" width="2512" height="1440" frameX="-48" frameY="0" frameWidth="2560" frameHeight="1440" />
+<SubTexture name="bgvfx loop0002" x="0" y="1440" width="2510" height="1440" frameX="-50" frameY="0" frameWidth="2560" frameHeight="1440" />
+</TextureAtlas>
